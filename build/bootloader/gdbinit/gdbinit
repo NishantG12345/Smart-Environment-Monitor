@@ -1,0 +1,2 @@
+source C:/Users/nisha/Desktop/esp32proj/build/bootloader/gdbinit/symbols
+source C:/Users/nisha/Desktop/esp32proj/build/bootloader/gdbinit/connect
